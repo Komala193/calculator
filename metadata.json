@@ -1,0 +1,6 @@
+{
+  "name": "Calculator",
+  "description": "A sleek, powerful, and aesthetically polished calculator app built with Jetpack Compose.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
